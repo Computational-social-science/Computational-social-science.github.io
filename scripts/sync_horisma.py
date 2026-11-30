@@ -61,6 +61,23 @@ PUBLIC_SOURCE_URLS = {
     'https://aclanthology.org/2026.eacl-long.303/',
     'https://aclanthology.org/2026.nllp-1.22/',
     'https://aclanthology.org/2026.findings-emnlp.343/',
+    'https://bashofstra.com/files/esr2025.pdf#page=3',
+    'https://centralconcepts.org/en/concepts/matthew-effect/',
+    'https://www.britishcouncil.jp/sites/default/files/eng-dreams-and-realities-en.pdf#page=188',
+    'https://libguides.gc.cuny.edu/publish/inequities',
+    'https://webdoc.sub.gwdg.de/ebook/a/2001/asisbook.pdf#page=249',
+    'https://liu.diva-portal.org/smash/get/diva2%3A433323/FULLTEXT01.pdf#page=3',
+    'https://cronfa.swansea.ac.uk/Record/cronfa42959',
+}
+PUBLIC_NOTE_LINK_REPLACEMENTS = {
+    'https://www.scribd.com/document/406746353/UNDERSTANDING-LITERACY-DEVELOPMENT-pdf':
+        'https://doi.org/10.4324/9781410613332',
+    'https://arthurjensen.net/wp-content/uploads/2014/06/Helmuth-Nyborg-The-Scientific-Study-of-General-Intelligence-FIXED-2003.pdf#page=286':
+        'https://doi.org/10.1016/B978-008043793-4/50052-0',
+    'https://zenodo.org/records/21611865/files/2805-6159-Entretextos-20-41-178.pdf?download=1':
+        'https://doi.org/10.5281/zenodo.21611865',
+    'https://cronfa.swansea.ac.uk/Record/cronfa42959/Download/0042959-02082018162535.pdf#page=11':
+        'https://cronfa.swansea.ac.uk/Record/cronfa42959',
 }
 LOCAL_LINKS = {
     'index.html', 'style.css', 'reader.css',
@@ -192,6 +209,8 @@ def public_source_notes(notes):
         text = re.sub(r' The empirical passage is current case node .*?\.(?=\s|$)', '', text)
         text = re.sub(r' Event records `[^`]+`.*?\.(?=\s|$)', '', text)
         text = re.sub(r', PDF page \d+ \(zero-based index \d+\)', '', text)
+        for source_url, public_url in PUBLIC_NOTE_LINK_REPLACEMENTS.items():
+            text = text.replace(f']({source_url})', f']({public_url})')
         if '131st AAAS Annual Meeting Montreal, Canada' in text and '436–439' in text:
             text += ' [Read the October notice](https://www.jstor.org/stable/1714302).'
         if '131st AAAS Annual Meeting.' in text and '1331–1369' in text:
