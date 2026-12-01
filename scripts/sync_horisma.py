@@ -68,6 +68,7 @@ PUBLIC_SOURCE_URLS = {
     'https://webdoc.sub.gwdg.de/ebook/a/2001/asisbook.pdf#page=249',
     'https://liu.diva-portal.org/smash/get/diva2%3A433323/FULLTEXT01.pdf#page=3',
     'https://cronfa.swansea.ac.uk/Record/cronfa42959',
+    'https://news.cnrs.fr/articles/when-beauty-overshadows-scientific-genius',
 }
 PUBLIC_NOTE_LINK_REPLACEMENTS = {
     'https://www.scribd.com/document/406746353/UNDERSTANDING-LITERACY-DEVELOPMENT-pdf':
