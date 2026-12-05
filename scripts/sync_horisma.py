@@ -72,6 +72,7 @@ PUBLIC_SOURCE_URLS = {
     'https://justmaths.co.uk/command-words-1-of-4/',
     'https://wordhistories.net/2018/10/02/matthew-effect-principle/',
     'https://phonogramuniversity.com/mattheweffect/',
+    'https://www.thewhyweproject.com/articles/what-is-the-matthew-effect',
 }
 PUBLIC_NOTE_LINK_REPLACEMENTS = {
     'https://www.scribd.com/document/406746353/UNDERSTANDING-LITERACY-DEVELOPMENT-pdf':
