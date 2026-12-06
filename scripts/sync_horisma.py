@@ -73,6 +73,7 @@ PUBLIC_SOURCE_URLS = {
     'https://wordhistories.net/2018/10/02/matthew-effect-principle/',
     'https://phonogramuniversity.com/mattheweffect/',
     'https://www.thewhyweproject.com/articles/what-is-the-matthew-effect',
+    'https://trepo.tuni.fi/handle/10024/66917',
 }
 PUBLIC_NOTE_LINK_REPLACEMENTS = {
     'https://www.scribd.com/document/406746353/UNDERSTANDING-LITERACY-DEVELOPMENT-pdf':
