@@ -74,6 +74,7 @@ PUBLIC_SOURCE_URLS = {
     'https://phonogramuniversity.com/mattheweffect/',
     'https://www.thewhyweproject.com/articles/what-is-the-matthew-effect',
     'https://trepo.tuni.fi/handle/10024/66917',
+    'https://brill.com/edcollchap-oa/book/9789004725058/BP000017.pdf#page=1',
 }
 PUBLIC_NOTE_LINK_REPLACEMENTS = {
     'https://www.scribd.com/document/406746353/UNDERSTANDING-LITERACY-DEVELOPMENT-pdf':
